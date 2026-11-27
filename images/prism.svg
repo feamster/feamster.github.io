@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C5282;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#f8f9fa"/>
+  <!-- Many probes in, a few representative probes out -->
+  <g stroke="#CBD5E0" stroke-width="3" stroke-linecap="round">
+    <line x1="15" y1="60" x2="78" y2="100"/>
+    <line x1="15" y1="80" x2="76" y2="104"/>
+    <line x1="15" y1="100" x2="74" y2="108"/>
+    <line x1="15" y1="120" x2="72" y2="112"/>
+    <line x1="15" y1="140" x2="70" y2="116"/>
+  </g>
+  <polygon points="100,40 150,150 50,150" fill="url(#g)"/>
+  <g stroke="#2C5282" stroke-width="4" stroke-linecap="round">
+    <line x1="128" y1="100" x2="185" y2="85"/>
+    <line x1="132" y1="110" x2="185" y2="120"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C5282;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#f8f9fa"/>
+  <!-- Flows enter a small fast model; uncertain flows escalate to a larger slow model -->
+  <g stroke="#CBD5E0" stroke-width="3" fill="none" stroke-linecap="round">
+    <line x1="20" y1="60" x2="62" y2="80"/>
+    <line x1="20" y1="85" x2="62" y2="85"/>
+    <line x1="20" y1="110" x2="62" y2="90"/>
+    <path d="M 98 80 C 130 60, 150 50, 182 50"/>
+    <path d="M 98 85 C 130 75, 150 70, 182 70"/>
+    <path d="M 90 100 C 95 130, 105 140, 118 142"/>
+    <line x1="166" y1="142" x2="182" y2="142"/>
+  </g>
+  <circle cx="80" cy="85" r="18" fill="url(#g)"/>
+  <circle cx="142" cy="142" r="26" fill="url(#g)"/>
+  <polygon points="182,44 192,50 182,56" fill="#2C5282"/>
+  <polygon points="182,64 192,70 182,76" fill="#2C5282"/>
+  <polygon points="182,136 192,142 182,148" fill="#2C5282"/>
+</svg>
